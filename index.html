@@ -3,9 +3,10 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#111315">
+    <meta name="theme-color" content="#f57c00">
     <title>EchoDrive — your music, your cloud</title>
     <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="./classic-music.css">
     <script src="./config.js"></script>
     <script src="https://accounts.google.com/gsi/client" async defer></script>
   </head>
@@ -13,12 +14,12 @@
     <div class="app-shell">
       <aside class="sidebar">
         <a class="brand" href="#" aria-label="EchoDrive home">
-          <span class="brand-mark" aria-hidden="true">e</span>
-          <span>echodrive</span>
+          <span class="brand-mark" aria-hidden="true">▶</span>
+          <span>EchoDrive</span>
         </a>
-        <p class="nav-label">YOUR SPACE</p>
+        <p class="nav-label">YOUR MUSIC</p>
         <nav aria-label="Main navigation">
-          <button class="nav-item active" id="library-nav" type="button"><span class="nav-icon">▤</span> Library</button>
+          <button class="nav-item active" id="library-nav" type="button"><span class="nav-icon">♫</span> Library</button>
           <button class="nav-item" id="radio-nav" type="button"><span class="nav-icon">◉</span> Radio</button>
         </nav>
         <div class="sidebar-bottom">
@@ -45,19 +46,20 @@
           <div class="hero">
             <div class="hero-copy">
               <p class="eyebrow">YOUR PERSONAL MUSIC SPACE</p>
-              <h1>Good music.<br><span>Right where you left it.</span></h1>
-              <p class="hero-description">A home for the tracks in your Google Drive. No uploads to someone else's music locker.</p>
+              <h1>Music you love.<br><span>Ready to play.</span></h1>
+              <p class="hero-description">Your collection, right from Google Drive. Pick a favorite and let your own radio take it from there.</p>
               <div class="hero-actions">
                 <button class="button button-primary" id="hero-connect" type="button">Connect your Drive <span aria-hidden="true">↗</span></button>
                 <button class="text-button" id="how-it-works" type="button">How it works <span aria-hidden="true">↓</span></button>
               </div>
             </div>
             <div class="hero-art" aria-hidden="true">
-              <div class="art-orbit orbit-one"></div>
-              <div class="art-orbit orbit-two"></div>
-              <div class="vinyl"><div class="vinyl-grooves"></div><div class="vinyl-label">ED<span>♫</span></div></div>
-              <div class="art-spark spark-one">✳</div><div class="art-spark spark-two">✦</div>
-              <div class="art-caption">SIDE A <span>·</span> YOURS</div>
+              <div class="hero-collection-art">
+                <div class="hero-cover cover-back-a"><span class="cover-art-label">SIDE A<br>IN THE SUN</span></div>
+                <div class="hero-cover cover-back-b"><span class="cover-art-label">NIGHT<br>DRIVE</span></div>
+                <div class="hero-cover cover-front"><span class="cover-note">♫</span><span class="cover-art-label">YOUR<br>COLLECTION</span></div>
+                <div class="hero-play-button">▶</div>
+              </div>
             </div>
           </div>
 
@@ -97,8 +99,8 @@
           <div class="radio-hero">
             <div class="radio-copy">
               <p class="eyebrow">A STATION OF YOUR OWN</p>
-              <h1>Let the next<br><span>song find you.</span></h1>
-              <p>Pick a track and we'll build a radio queue from the music in your Drive.</p>
+              <h1>Pick a favorite.<br><span>Keep the music going.</span></h1>
+              <p>Choose a track and EchoDrive will build a radio queue from the music in your Drive.</p>
             </div>
             <div class="radio-visual" aria-hidden="true"><div class="radio-ring ring-a"></div><div class="radio-ring ring-b"></div><div class="radio-center">♫</div><span class="radio-dot dot-a"></span><span class="radio-dot dot-b"></span><span class="radio-dot dot-c"></span></div>
           </div>

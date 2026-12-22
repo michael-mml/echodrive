@@ -148,3 +148,142 @@ button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-v
   .radio-visual { right: -60px; opacity: .72; }
   .player { border-top-color: #e0e0e0; background: #fff; }
 }
+
+.sidebar {
+  width: 228px;
+  background: #fff;
+  border-right-color: #e6e6e6;
+  box-shadow: 1px 0 5px #00000008;
+}
+
+.nav-item.active {
+  position: relative;
+  background: #fff8f0;
+  color: #e66e00;
+}
+
+.nav-item.active::before {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 3px;
+  background: #f57c00;
+  content: "";
+}
+
+.main-content {
+  max-width: none;
+  margin-left: 228px;
+  padding-right: 42px;
+  padding-left: 42px;
+  background: var(--bg);
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  height: 64px;
+  margin: 0 -42px;
+  padding: 0 42px;
+  background: #f57c00;
+  border-bottom: 0;
+  box-shadow: 0 2px 5px #0000001c;
+}
+
+.breadcrumbs { color: #fff4e8; }
+.breadcrumbs strong { color: #fff; }
+.crumb-slash { color: #ffffff80; }
+.connection-state { color: #fff3e3; }
+.connection-state.connected i { background: #d8f4b4; box-shadow: 0 0 8px #fff8; }
+.button-connect { background: #fff; border-color: #fff; color: #d96600; }
+.button-connect:hover { background: #fff5e9; border-color: #fff5e9; }
+
+.hero {
+  min-height: 290px;
+  margin: 24px 0 34px;
+  border: 1px solid #e8e8e8;
+  border-radius: 3px;
+  background: #fff;
+  box-shadow: 0 1px 4px #0000000c;
+}
+
+.hero .eyebrow { color: #e66e00; }
+.hero h1 { color: #292929; letter-spacing: -1.1px; }
+.hero h1 span { color: #e66e00; }
+.hero-description { color: #707070; }
+.hero .button-primary { background: #f57c00; color: #fff; }
+.hero .button-primary:not(:disabled):hover { background: #e66e00; }
+.hero .text-button { color: #777; }
+.hero .text-button:hover { color: #d96600; }
+
+.hero-cover {
+  width: 164px;
+  height: 164px;
+  border-radius: 2px;
+  box-shadow: 0 9px 20px #3333;
+}
+
+.hero-play-button {
+  width: 44px;
+  height: 44px;
+  border: 2px solid #fff;
+  background: #f57c00;
+  box-shadow: 0 3px 9px #0003;
+}
+
+.track-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(165px, 1fr));
+  gap: 14px;
+  overflow: visible;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.track-row {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  grid-template-columns: minmax(0, 1fr) 32px;
+  grid-template-rows: auto auto 32px;
+  gap: 9px 6px;
+  padding: 10px;
+  border: 1px solid #e8e8e8;
+  border-radius: 3px;
+  background: #fff;
+  box-shadow: 0 1px 2px #00000008;
+}
+
+.track-row:hover { border-color: #e8e0d8; background: #fff; box-shadow: 0 3px 10px #00000012; }
+.track-number, .track-size { display: none; }
+.track-art { grid-column: 1 / -1; width: 100%; height: auto; aspect-ratio: 1; font-size: 30px; }
+.track-copy { grid-column: 1 / -1; align-self: start; gap: 5px; }
+.track-copy strong { font-size: 12px; }
+.track-copy span { font-size: 10px; }
+.row-play { grid-column: 2; grid-row: 3; justify-self: end; align-self: center; opacity: 1; }
+.row-radio { grid-column: 1; grid-row: 3; justify-self: start; align-self: center; }
+.row-play { opacity: 1; }
+.empty-state { grid-column: 1 / -1; border: 1px solid #e8e8e8; border-radius: 3px; background: #fff; }
+.player { border-top-color: #dedede; background: #fff; box-shadow: 0 -3px 12px #0000000b; }
+
+@media (max-width: 1080px) {
+  .main-content { padding-right: 30px; padding-left: 30px; }
+  .topbar { margin-right: -30px; margin-left: -30px; padding-right: 30px; padding-left: 30px; }
+}
+
+@media (max-width: 760px) {
+  .main-content { margin-left: 0; padding-right: 20px; padding-left: 20px; }
+  .topbar { margin-right: -20px; margin-left: -20px; padding-right: 20px; padding-left: 20px; background: #f57c00; }
+  .sidebar { width: 100%; }
+  .hero { min-height: 335px; margin-top: 18px; padding: 27px 22px; }
+  .hero-art { right: -78px; width: 58%; opacity: .38; }
+  .hero-collection-art { left: 50%; transform: translate(-50%, -50%) scale(.78); }
+  .hero-copy { max-width: 340px; }
+  .hero h1 { font-size: 35px; }
+  .track-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .track-row { gap: 8px 5px; padding: 8px; }
+  .track-art { width: 100%; height: auto; }
+  .row-radio { font-size: 8px; }
+  .player { border-top-color: #e0e0e0; background: #fff; }
+}

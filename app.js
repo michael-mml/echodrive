@@ -1,4 +1,5 @@
 import { buildRadioQueue } from "./radio.js";
+import { getGoogleClientId } from "./oauth.js";
 
 const DRIVE_API = "https://www.googleapis.com/drive/v3";
 const DRIVE_SCOPE = "https://www.googleapis.com/auth/drive.file";
@@ -130,8 +131,11 @@ async function loadTracks() {
 }
 
 function connectDrive() {
-  if (!window.APP_CONFIG?.googleClientId) {
-    showNotice("Add your Google OAuth client ID to config.js, then reload the page.", true);
+  let clientId;
+  try {
+    clientId = getGoogleClientId(window.APP_CONFIG?.googleClientId);
+  } catch (error) {
+    showNotice(error.message, true);
     return;
   }
   if (!window.google?.accounts?.oauth2) {
@@ -140,7 +144,7 @@ function connectDrive() {
   }
   if (!state.tokenClient) {
     state.tokenClient = window.google.accounts.oauth2.initTokenClient({
-      client_id: window.APP_CONFIG.googleClientId,
+      client_id: clientId,
       scope: DRIVE_SCOPE,
       callback: async (tokenResponse) => {
         if (tokenResponse.error) {

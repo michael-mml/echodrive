@@ -14,7 +14,7 @@ Do not open `index.html` as a `file://` URL; Google OAuth requires a web origin.
 
 ## Deploy free with GitHub Pages
 
-The included GitHub Actions workflow publishes the static app whenever changes are pushed to `master`. In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**. After the first successful workflow run, the site will be available at `https://<owner>.github.io/<repository>/`.
+The included GitHub Actions workflow enables Pages and publishes the static app whenever changes are pushed to `master`. After the first successful workflow run, the site will be available at `https://<owner>.github.io/<repository>/`.
 
 Set `googleClientId` in `config.js` to a Google OAuth 2.0 web client ID, enable the Drive API in its Google Cloud project, and add the site's origin (for example, `https://<owner>.github.io`) to **Authorized JavaScript origins**. The client ID is public browser configuration; never publish a client secret.
 
